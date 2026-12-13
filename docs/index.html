@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lumen — padronização acadêmica e revisão assistida por inteligência artificial.">
+  <meta name="theme-color" content="#24211e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Lumen — Document Intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Lumen — início">
+        <span class="brand-mark">L</span>
+        <span class="brand-copy"><strong>Lumen<span>.</span></strong><small>DOCUMENT INTELLIGENCE</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#pipeline">Como funciona</a>
+        <a href="#correcoes">Revisão</a>
+        <a href="#extracao">Recursos</a>
+      </nav>
+      <a class="nav-cta" href="#analisar">Abrir análise <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-width">
+      <p class="eyebrow">PADRONIZAÇÃO · REVISÃO · DOCUMENTOS ACADÊMICOS</p>
+      <h1>O cuidado editorial da escrita acadêmica <em>rigorosa.</em></h1>
+      <div class="hero-bottom">
+        <p class="hero-copy">Envie seu trabalho e receba uma cópia organizada conforme o perfil ABNT do tipo de documento, acompanhada de uma revisão que aponta oportunidades de melhoria — sem tomar para si a autoria do texto.</p>
+        <aside class="value-note">
+          <span class="mono-label">A proposta do Lumen</span>
+          <p>Uma entrega para a forma. Outra para a reflexão sobre o texto.</p>
+        </aside>
+      </div>
+      <div class="hero-actions">
+        <a class="button button-ember" href="#analisar">Padronizar meu trabalho <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" href="#pipeline">Conhecer o processo</a>
+      </div>
+      <div class="hero-footnote"><span class="signal-dot"></span> OCR e busca semântica no navegador · Análise textual com Gemini após consentimento</div>
+    </section>
+
+    <section class="pipeline-band" id="pipeline">
+      <div class="page-width section-padding">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow muted-eyebrow">O PROCESSO</p>
+            <h2>Da entrada às duas entregas.</h2>
+          </div>
+          <p class="mono-note">DOCUMENTO → IA → RESULTADOS</p>
+        </div>
+        <div class="pipeline-grid">
+          <article class="pipeline-card">
+            <span class="card-index">01</span>
+            <p class="card-kicker">TELA DE ENTRADA</p>
+            <h3>Depósito do manuscrito</h3>
+            <p>Adicione texto, um arquivo TXT ou um PDF. O conteúdo é extraído e preparado para análise.</p>
+            <div class="mini-file"><span class="file-glyph">PDF</span><span>trabalho-academico.pdf</span><span class="file-state">PRONTO</span></div>
+          </article>
+          <article class="pipeline-card dark-card">
+            <span class="card-index">02</span>
+            <p class="card-kicker">PROCESSAMENTO COM IA</p>
+            <h3>Análise em camadas</h3>
+            <p>OCR, busca semântica e Gemini trabalham em sequência para apoiar a leitura e a auditoria.</p>
+            <div class="pipeline-tags"><span>OCR</span><span>EMBEDDINGS</span><span>LLM</span></div>
+          </article>
+          <article class="pipeline-card">
+            <span class="card-index">03</span>
+            <p class="card-kicker">TELA DE SAÍDA</p>
+            <h3>Duas entregas independentes</h3>
+            <p>Um trabalho formatado conforme a norma e um relatório separado com sugestões de revisão.</p>
+            <div class="mini-deliveries"><span>↳ Trabalho padronizado</span><span>↳ Relatório de revisão</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section page-width" id="correcoes">
+      <div class="editorial-copy">
+        <p class="eyebrow">REVISÃO COM AUTORIA PRESERVADA</p>
+        <h2>O texto continua sendo <em>seu.</em></h2>
+        <p class="section-lead">O Lumen identifica pontos que merecem atenção e explica por que podem ser melhorados. As sugestões ficam no relatório: nenhuma correção gramatical é aplicada automaticamente ao trabalho.</p>
+        <article class="suggestion-example">
+          <div class="suggestion-top"><span class="card-kicker">EXEMPLO ILUSTRATIVO · COESÃO</span><span class="example-mark">01</span></div>
+          <p class="example-caption">Trecho que merece atenção</p>
+          <blockquote>“Os resultados foram positivos. A pesquisa também teve muitas etapas.”</blockquote>
+          <p class="example-caption">O que observar</p>
+          <p class="example-explanation">As frases apresentam informações próximas, mas a relação entre o resultado e o percurso metodológico não está explícita.</p>
+          <p class="example-caption">Possível sugestão</p>
+          <p class="example-suggestion">Explicitar como as etapas da pesquisa contribuíram para os resultados apresentados.</p>
+          <p class="example-disclaimer">Exemplo de apresentação do feedback; não representa uma análise executada.</p>
+        </article>
+      </div>
+      <figure class="editorial-image">
+        <img src="assets/manuscrito.jpg" alt="Manuscrito acadêmico e caneta sobre uma mesa, sob um feixe de luz" width="1024" height="1280" loading="lazy">
+        <figcaption><span class="mono-label">PRINCÍPIO LUMEN</span><span>Clareza não é enfeite. É método.</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="outputs-band" id="extracao">
+      <div class="page-width section-padding">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow muted-eyebrow">O QUE VOCÊ RECEBE</p>
+            <h2>Dois resultados. Propósitos diferentes.</h2>
+          </div>
+        </div>
+        <div class="output-grid">
+          <article class="output-card output-document">
+            <span class="output-number">SAÍDA 01</span>
+            <div class="output-icon" aria-hidden="true">Aa</div>
+            <h3>Trabalho padronizado</h3>
+            <p>Uma cópia do conteúdo, organizada conforme o perfil ABNT correspondente ao tipo de documento selecionado.</p>
+            <ul><li>Texto selecionável e pesquisável</li><li>Hierarquia de títulos e parágrafos</li><li>Configurações básicas de página e texto</li></ul>
+          </article>
+          <article class="output-card output-review">
+            <span class="output-number">SAÍDA 02</span>
+            <div class="output-icon" aria-hidden="true">¶</div>
+            <h3>Relatório de revisão</h3>
+            <p>Uma leitura crítica com apontamentos localizados, explicações e sugestões para apoiar a revisão manual.</p>
+            <ul><li>Gramática, coesão e coerência</li><li>Checklist normativo e referências</li><li>Observações visuais, quando disponíveis</li></ul>
+          </article>
+          <aside class="output-note-card">
+            <p class="mono-label">IMPORTANTE</p>
+            <p>O Lumen não substitui a conferência das normas oficiais nem o julgamento do autor. A reconstrução de PDFs pode não preservar todos os elementos complexos do arquivo original.</p>
+            <a href="#analisar">Começar uma análise <span aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+        <div class="extraction-strip">
+          <div><span class="strip-index">A</span><span><strong>Texto e TXT</strong><small>Leitura direta no navegador</small></span></div>
+          <div><span class="strip-index">B</span><span><strong>PDF com texto</strong><small>Extração com PDF.js</small></span></div>
+          <div><span class="strip-index">C</span><span><strong>PDF digitalizado</strong><small>Renderização e OCR com Tesseract.js</small></span></div>
+          <div><span class="strip-index">D</span><span><strong>Critérios normativos</strong><small>Recuperação semântica com Transformers.js</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="analyzer-section page-width" id="analisar" aria-labelledby="analyzer-title">
+      <div class="analyzer-heading">
+        <p class="eyebrow">ÁREA DE ANÁLISE</p>
+        <h2 id="analyzer-title">Deposite o manuscrito.<br>Receba a <em>padronização.</em></h2>
+        <p>Preencha os dados abaixo. O trabalho formatado e o relatório de revisão serão gerados separadamente.</p>
+      </div>
+
+      <div class="analyzer-layout">
+        <section class="analyzer-form-card" aria-labelledby="input-title">
+          <div class="section-top">
+            <div><p class="step">01 / DOCUMENTO</p><h2 id="input-title">Prepare seu trabalho</h2></div>
+            <span class="local-label">OCR e busca semântica locais</span>
+          </div>
+
+          <div class="field">
+            <div class="field-label-row"><label for="document-text">Texto do documento</label><span id="char-count" class="char-count">0 / 50.000 caracteres</span></div>
+            <textarea id="document-text" rows="11" maxlength="50000" placeholder="Cole aqui o texto do seu trabalho acadêmico ou selecione um arquivo TXT ou PDF..."></textarea>
+            <div class="field-foot"><span>O texto original não é alterado pelas sugestões.</span><span>Limite: 50.000 caracteres</span></div>
+          </div>
+
+          <div class="upload-row">
+            <label class="file-button" for="document-file"><span aria-hidden="true">＋</span> Anexar arquivo TXT ou PDF</label>
+            <input id="document-file" type="file" accept=".txt,.pdf,text/plain,application/pdf">
+            <span id="file-name" class="file-name">Nenhum arquivo selecionado</span>
+          </div>
+          <p class="field-hint">PDFs com texto selecionável são extraídos diretamente. Páginas digitalizadas podem acionar OCR. Confira o texto extraído antes de continuar.</p>
+
+          <div class="settings-grid">
+            <div class="field">
+              <label for="document-type">Tipo de trabalho</label>
+              <select id="document-type">
+                <option value="Artigo científico">Artigo científico</option>
+                <option value="Projeto de pesquisa">Projeto de pesquisa</option>
+                <option value="Monografia/TCC">Monografia/TCC</option>
+                <option value="Dissertação/Tese">Dissertação/Tese</option>
+              </select>
+              <p id="document-type-hint" class="field-hint">Artigo científico — estrutura de apresentação específica para artigos em publicação periódica.</p>
+            </div>
+            <div class="field">
+              <span class="field-static-label">Norma de formatação</span>
+              <div class="static-value" aria-label="Norma de formatação: ABNT">ABNT</div>
+              <p class="field-hint">Perfil normativo aplicado automaticamente.</p>
+            </div>
+          </div>
+
+          <details class="metadata-panel">
+            <summary>Dados de identificação do trabalho <span>(preencha os dados disponíveis; campos obrigatórios ausentes serão indicados no PDF)</span></summary>
+            <div class="settings-grid metadata-grid">
+              <div class="field" data-document-profiles="article,research-project,undergraduate-work,graduate-work"><label for="meta-author">Autor(es)</label><input id="meta-author" type="text" maxlength="180" placeholder="Nome completo"></div>
+              <div class="field" data-document-profiles="article,research-project,undergraduate-work,graduate-work"><label id="meta-institution-label" for="meta-institution">Instituição</label><input id="meta-institution" type="text" maxlength="180" placeholder="Universidade, instituição ou entidade"></div>
+              <div class="field" data-document-profiles="article,undergraduate-work,graduate-work"><label id="meta-course-label" for="meta-course">Curso / departamento</label><input id="meta-course" type="text" maxlength="180" placeholder="Curso, departamento ou unidade"></div>
+              <div class="field" data-document-profiles="article,undergraduate-work,graduate-work"><label for="meta-area">Área de concentração</label><input id="meta-area" type="text" maxlength="180" placeholder="Área de concentração, se aplicável"></div>
+              <div class="field" data-document-profiles="research-project,undergraduate-work,graduate-work"><label for="meta-advisor">Orientador(a), se houver</label><input id="meta-advisor" type="text" maxlength="180" placeholder="Nome completo do(a) orientador(a)"></div>
+              <div class="field" data-document-profiles="research-project,undergraduate-work,graduate-work"><label for="meta-coadvisor">Coorientador(a), se houver</label><input id="meta-coadvisor" type="text" maxlength="180" placeholder="Nome completo, se houver"></div>
+              <div class="field" data-document-profiles="research-project,undergraduate-work,graduate-work"><label for="meta-city">Cidade</label><input id="meta-city" type="text" maxlength="100" placeholder="Cidade"></div>
+              <div class="field" data-document-profiles="research-project,undergraduate-work,graduate-work"><label for="meta-state">UF</label><input id="meta-state" type="text" maxlength="2" placeholder="Ex.: MG"></div>
+              <div class="field" data-document-profiles="research-project,undergraduate-work,graduate-work"><label for="meta-year">Ano de entrega / depósito</label><input id="meta-year" type="text" inputmode="numeric" maxlength="4" placeholder="AAAA"></div>
+              <div class="field" data-document-profiles="article"><label for="meta-email">Contato dos autores</label><input id="meta-email" type="text" maxlength="240" placeholder="E-mail ou contato de cada autor"></div>
+              <div class="field" data-document-profiles="article"><label for="meta-author-bio">Currículo sucinto dos autores</label><input id="meta-author-bio" type="text" maxlength="500" placeholder="Titulação e atuação acadêmica de cada autor"></div>
+              <div class="field" data-document-profiles="article"><label for="meta-submission-date">Data de submissão</label><input id="meta-submission-date" type="text" maxlength="10" placeholder="DD/MM/AAAA"></div>
+              <div class="field" data-document-profiles="article,undergraduate-work,graduate-work"><label for="meta-approval-date">Data de aprovação</label><input id="meta-approval-date" type="text" maxlength="10" placeholder="DD/MM/AAAA"></div>
+              <div class="field" data-document-profiles="article,undergraduate-work,graduate-work"><label for="meta-keywords">Palavras-chave</label><input id="meta-keywords" type="text" maxlength="240" placeholder="Termo 1; termo 2; termo 3"></div>
+              <div class="field full-field" data-document-profiles="research-project,undergraduate-work,graduate-work"><label id="meta-nature-label" for="meta-nature">Natureza e objetivo do trabalho</label><input id="meta-nature" type="text" maxlength="320" placeholder="Ex.: Trabalho apresentado como requisito de aprovação na disciplina..."></div>
+              <div class="field full-field" data-document-profiles="article,research-project,undergraduate-work,graduate-work"><label id="meta-title-label" for="meta-title">Título do trabalho, se necessário</label><input id="meta-title" type="text" maxlength="240" placeholder="Título do trabalho"></div>
+            </div>
+          </details>
+
+          <div class="field api-field">
+            <label for="gemini-key">Chave de teste — Gemini API</label>
+            <input id="gemini-key" type="password" autocomplete="off" spellcheck="false" placeholder="Insira sua chave temporária do Google AI Studio">
+            <p class="field-hint">A chave não é gravada no navegador. Como a chamada é direta, ela pode ser inspecionada durante o uso. Utilize uma chave temporária.</p>
+          </div>
+
+          <div class="ethics-box">
+            <p class="ethics-title">Privacidade, uso de IA e revisão humana</p>
+            <p>OCR e embeddings são processados localmente. Após sua autorização, o texto, os dados de identificação preenchidos no formulário e as prévias visuais selecionadas podem ser enviados ao Google Gemini para análise. O Free Tier pode permitir o uso do conteúdo pelo provedor para aprimorar produtos. Não envie documentos confidenciais.</p>
+            <label class="check-line"><input id="consent-data" type="checkbox"><span>Li o aviso e autorizo o envio do texto, dos metadados de identificação preenchidos e das prévias visuais necessárias ao Google Gemini para esta análise.</span></label>
+            <label class="check-line"><input id="human-review" type="checkbox"><span>Entendo que os resultados podem conter erros e farei a revisão humana do documento padronizado e das sugestões.</span></label>
+            <p class="scope-note">O Lumen não fabrica fontes, não comprova a existência de referências e não garante conformidade integral. A aplicação segue somente os critérios implementados e deve ser conferida com as exigências da instituição.</p>
+          </div>
+
+          <div class="action-row">
+            <button id="analyze-button" class="primary-button" type="button">Padronizar e revisar <span aria-hidden="true">↗</span></button>
+            <button id="clear-button" class="secondary-button" type="button">Limpar formulário</button>
+          </div>
+          <div id="progress" class="progress" role="status" aria-live="polite" hidden>
+            <div class="progress-track"><span id="progress-bar"></span></div>
+            <p id="progress-text">Preparando análise...</p>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite">Aguardando documento.</p>
+        </section>
+
+        <aside class="analyzer-aside">
+          <div class="aside-value">
+            <p class="mono-label">PROPOSIÇÃO DE VALOR</p>
+            <p>Rigor na forma. Autonomia sobre o conteúdo.</p>
+          </div>
+          <div class="aside-card">
+            <p class="mono-label">DUAS ENTREGAS</p>
+            <div class="aside-delivery"><span>01</span><div><strong>Trabalho padronizado</strong><small>Documento formatado para conferência.</small></div></div>
+            <div class="aside-delivery"><span>02</span><div><strong>Relatório de revisão</strong><small>Apontamentos e sugestões que não são aplicados.</small></div></div>
+          </div>
+          <div class="aside-card aside-dark">
+            <p class="mono-label">OBJETIVO DO SISTEMA</p>
+            <ul><li>Aplicar os parâmetros de formatação selecionados.</li><li>Apontar questões gramaticais e de coesão.</li><li>Relacionar critérios recuperados ao conteúdo.</li><li>Preservar a decisão final do autor.</li></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="document-section" class="result-section page-width" hidden aria-labelledby="document-output-title">
+      <div class="result-heading">
+        <p class="eyebrow">SAÍDA 01 · DOCUMENTO</p>
+        <h2 id="document-output-title">Trabalho <em>padronizado.</em></h2>
+        <p id="document-output-note" class="output-note"></p>
+      </div>
+      <div class="result-actions document-result-actions">
+        <button id="download-document-button" class="button button-ember" type="button"><span aria-hidden="true">↓</span> Salvar em PDF</button>
+      </div>
+      <div id="document-preview" class="document-preview">
+        <div class="document-preview-heading">
+          <strong id="document-preview-title">Lumen — Documento padronizado</strong>
+          <span id="document-preview-meta">Pré-visualização paginada</span>
+        </div>
+        <div id="document-preview-pages" class="document-preview-pages" aria-label="Pré-visualização paginada do trabalho padronizado"></div>
+      </div>
+    </section>
+
+    <section id="report-section" class="result-section page-width report-panel" hidden aria-labelledby="report-title">
+      <div class="result-heading report-heading">
+        <div><p class="eyebrow">SAÍDA 02 · REVISÃO</p><h2 id="report-title">Relatório de <em>revisão.</em></h2></div>
+        <div class="report-actions"><button id="download-report-pdf-button" class="button button-outline" type="button"><span aria-hidden="true">↓</span> Salvar relatório em PDF</button></div>
+      </div>
+      <div id="report-content"></div>
+      <p class="report-disclaimer">Relatório gerado por IA. As sugestões gramaticais não são aplicadas ao trabalho. O autor decide manualmente se deseja adotá-las. Os critérios normativos são limitados e exigem conferência humana.</p>
+    </section>
+
+    <section class="history-section page-width" aria-labelledby="history-title">
+      <div class="history-heading"><div><p class="eyebrow muted-eyebrow">SESSÃO ATUAL</p><h2 id="history-title">Histórico recente</h2></div><button id="clear-history" class="text-button" type="button">Limpar histórico</button></div>
+      <div id="history-list" class="history-list"><p class="empty">Nenhuma análise nesta sessão.</p></div>
+      <p class="field-hint">O histórico contém somente resumos dos relatórios da sessão. Não armazena o documento original, os PDFs gerados ou a chave da API.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main page-width"><p>Escreva com <em>confiança.</em><br>Publique com método.</p><a class="footer-cta" href="#analisar">Começar agora ↗</a></div>
+    <div class="footer-bottom"><div class="page-width"><span>LUMEN — DOCUMENT INTELLIGENCE</span><span>Projeto acadêmico · Anny Melo e João Rosa</span></div></div>
+  </footer>
+</body>
+</html>
